@@ -1,10 +1,8 @@
 ## Hi 👋! My name is Bengühan 
 </br>
 <div>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=Benguhan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  /> 
 
-
-  <img align="right" height="150" width="300" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczBmdGt2dnQwM3A2Mm01ZG9jcXIyYWdxOGtnOHkyMG84ZDNhdmcwMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/noyBeNjH4nbtXV5ZLA/giphy.gif"  >
+  <img height="150" width="300" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczBmdGt2dnQwM3A2Mm01ZG9jcXIyYWdxOGtnOHkyMG84ZDNhdmcwMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/noyBeNjH4nbtXV5ZLA/giphy.gif"  >
 </div>
 
 
