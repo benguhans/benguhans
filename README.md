@@ -2,15 +2,15 @@
 
 ### Projects
 
-<a href="https://github.com/Benguhan/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-dark.svg"><img src="img/closetra-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
-<a href="https://github.com/Benguhan/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-dark.svg"><img src="img/plotlist-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. Coming soon."></picture></a>
+<a href="https://github.com/benguhans/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-dark.svg"><img src="img/closetra-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
+<a href="https://github.com/benguhans/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-dark.svg"><img src="img/plotlist-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. Coming soon."></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-dark.svg"><img src="img/upcoming-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
 
 <details>
 <summary>Older projects</summary>
 <br>
 
-[Angular-Kanban](https://github.com/Benguhan/Angular-Kanban) · [KidZone](https://github.com/Benguhan/KidZone) · [Netflix](https://github.com/Benguhan/Netflix/tree/dev2) · [Pokedex](https://github.com/Benguhan/Pokedex) · [NGXS-EX](https://github.com/Benguhan/NGXS-EX) · [beMyValentine](https://github.com/Benguhan/beMyValentine)
+[Angular-Kanban](https://github.com/benguhans/Angular-Kanban) · [KidZone](https://github.com/benguhans/KidZone) · [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [Pokedex](https://github.com/benguhans/Pokedex) · [NGXS-EX](https://github.com/benguhans/NGXS-EX) · [beMyValentine](https://github.com/benguhans/beMyValentine)
 
 </details>
 
@@ -28,8 +28,8 @@
 <img src="img/stats.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Benguhan/Benguhan/raw/output/snake-dark.svg">
-<img src="https://github.com/Benguhan/Benguhan/raw/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions">
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/benguhans/benguhans/raw/output/snake-dark.svg">
+<img src="https://github.com/benguhans/benguhans/raw/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions">
 </picture>
 
 ## 📬 Connect With Me

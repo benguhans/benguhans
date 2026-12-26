@@ -28,10 +28,10 @@ def badge(n,t,bg,fg="#FFFFFF"):
 def stats():
     "dil dağılımı (herkese açık depolar, GitHub'dan canlı okunur) + birkaç sayı"
     import json,collections
-    q='{user(login:"Benguhan"){createdAt repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){totalCount nodes{name languages(first:10){edges{size node{name}}}}}}}'
+    q='{user(login:"benguhans"){createdAt repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){totalCount nodes{name languages(first:10){edges{size node{name}}}}}}}'
     u=json.loads(subprocess.run(["gh","api","graphql","-f","query="+q],capture_output=True,text=True,check=True).stdout)["data"]["user"]
     c=collections.Counter()
-    for r in (x for x in u["repositories"]["nodes"] if x["name"]!="Benguhan"):
+    for r in (x for x in u["repositories"]["nodes"] if x["name"]!="benguhans"):
         for e in r["languages"]["edges"]: c[e["node"]["name"]]+=e["size"]
     tot=sum(c.values()); top=c.most_common(5); w,h=860,264; d,b=panel(w,h); css="@keyframes b{from{transform:scaleX(0)}}.b{transform-origin:182px 0;animation:b 1.4s cubic-bezier(.2,.7,.2,1) both}"
     b+=f'<path d="M560 0V{h}" stroke="#000" stroke-opacity=".6" stroke-width="3"/><path d="M562.5 0V{h}" stroke="#FFFFFF" stroke-opacity=".14"/>'
