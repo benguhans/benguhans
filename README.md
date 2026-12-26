@@ -1,45 +1,65 @@
-## Hi 👋! My name is Bengühan 
-</br>
-<div>
+<img src="assets/header.svg" width="100%" alt="Bengühan. I build apps. Computer engineering, BAU.">
 
-  <img height="150" width="300" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczBmdGt2dnQwM3A2Mm01ZG9jcXIyYWdxOGtnOHkyMG84ZDNhdmcwMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/noyBeNjH4nbtXV5ZLA/giphy.gif"  >
-</div>
+## 🎯 About Me
 
+<table>
+<tr>
+<td width="58%" valign="top">
 
- ## Skills
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-</div>
-</br>
+```js
+const benguhan = {
+  studies: "Computer Engineering @ BAU",
 
+  building: ["Mobile apps", "Web apps"],
+  shipped: ["Closetra, on the App Store"],
 
-## Contact 
-<div> 
-  <a href="https://www.linkedin.com/in/benguhansahin/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"height="35" alt="linkedin logo"></a> 
-  <a href = "mailto: benguhansahin@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"height="35" alt="gmail logo"></a>
- </br>
-</br>
- 
-  ![Snake animation](https://github.com/eagrundy/eagrundy/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+  tech: {
+    mobile: ["React Native", "Expo", "Java"],
+    web: ["Angular", "TypeScript", "Tailwind"],
+    backend: ["Supabase", "Firebase"],
+  },
+
+  next: "something new...",
+};
+```
+
+</td>
+<td width="42%" valign="top">
+<img src="assets/window.svg" width="100%" alt="A desk by a city window at night, code on the screen">
+</td>
+</tr>
+</table>
+
+## 🚀 Projects
+
+<a href="https://apps.apple.com/app/id6850379332"><img src="assets/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. On the App Store."></a>
+
+<img src="assets/next.svg" width="100%" alt="2. Next project: something new is on the way.">
+
+<details>
+<summary>Older projects</summary>
+<br>
+
+[Angular-Kanban](https://github.com/Benguhan/Angular-Kanban) · [KidZone](https://github.com/Benguhan/KidZone) · [Netflix](https://github.com/Benguhan/Netflix/tree/dev2) · [Pokedex](https://github.com/Benguhan/Pokedex) · [NGXS-EX](https://github.com/Benguhan/NGXS-EX) · [beMyValentine](https://github.com/Benguhan/beMyValentine)
+
+</details>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,ts,js,angular,java,cpp,html,css,tailwind,bootstrap,supabase,firebase,androidstudio,unity,git,github&theme=dark&perline=8" alt="React, TypeScript, JavaScript, Angular, Java, C++, HTML, CSS, Tailwind, Bootstrap, Supabase, Firebase, Android Studio, Unity, Git, GitHub">
+</p>
+<p align="center">
+<img src="assets/reactnative.svg" height="28" alt="React Native"> <img src="assets/expo.svg" height="28" alt="Expo">
+</p>
+
+## 📊 GitHub
+
+<img src="assets/stats.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
+
+## 📬 Connect With Me
+
+<p align="center">
+<a href="https://www.linkedin.com/in/benguhansahin/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>
+<a href="https://apps.apple.com/app/id6850379332"><img src="assets/appstore.svg" height="32" alt="App Store"></a>
+</p>
