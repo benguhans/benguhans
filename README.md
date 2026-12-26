@@ -1,34 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Bengühan. I build apps. Computer engineering, BAU.">
-
-## 🎯 About Me
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-```js
-const benguhan = {
-  studies: "Computer Engineering @ BAU",
-
-  building: ["Mobile apps", "Web apps"],
-  shipped: ["Closetra, on the App Store"],
-
-  tech: {
-    mobile: ["React Native", "Expo", "Java"],
-    web: ["Angular", "TypeScript", "Tailwind"],
-    backend: ["Supabase", "Firebase"],
-  },
-
-  next: "something new...",
-};
-```
-
-</td>
-<td width="42%" valign="top">
-<img src="assets/window.svg" width="100%" alt="A desk by a city window at night, code on the screen">
-</td>
-</tr>
-</table>
+<img src="assets/about.svg" width="100%" alt="Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: something new.">
 
 ## 🚀 Projects
 
