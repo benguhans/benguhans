@@ -1,7 +1,7 @@
 """Profil çizimlerini üretir:  python3 tools/make.py   (Mac gerekir)
 Yeni proje eklemek için PROJECTS listesine bir satır ekle, sonra README.md'ye resmini koy."""
 import os,subprocess,functools
-HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../assets"
+HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
 # (dosya adı, kat, ad, açıklama, sağdaki yazı, yayında mı)
 PROJECTS=[
  ("closetra","1","Closetra","Outfit ideas from the clothes you own","App Store",True),
