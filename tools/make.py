@@ -50,32 +50,31 @@ def badge(n,t,bg,fg="#FFFFFF"):
     w=round(x+12); save(n,w,32,"",f'<rect width="{w}" height="32" rx="5" fill="{bg}"/>'+b,t)
 
 def about():
-    "gece masası: ekranda isim + kısa tanıtım"
-    import random; R=random.Random(11); w,h=860,452; d,_=panel(w,h)
-    d+='<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#050507"/><stop offset=".6" stop-color="#0B0C14"/><stop offset="1" stop-color="#1B1C33"/></linearGradient><clipPath id="wi"><rect x="30" y="26" width="800" height="300"/></clipPath><radialGradient id="mg"><stop stop-color="#7F86C9" stop-opacity=".2"/><stop offset="1" stop-color="#7F86C9" stop-opacity="0"/></radialGradient>'
-    b='<rect width="860" height="452" fill="#060607"/><g clip-path="url(#wi)"><rect x="30" y="26" width="800" height="300" fill="url(#sk)"/><circle cx="752" cy="104" r="30" fill="#E8E8F0"/><circle cx="764" cy="96" r="26" fill="#07070B"/>'
-    for _i in range(26): b+=f'<circle class="tw" style="animation-delay:-{R.random()*9:.1f}s" cx="{R.randint(36,824)}" cy="{R.randint(32,170)}" r="1.4" fill="#fff"/>'
-    for col,lo,hi,lit in (("#12131C",90,170,0),("#0A0A0F",50,130,1)):
-        x=26
-        while x<830:
-            ww=R.choice([40,52,64]); hh=R.randint(lo,hi); b+=f'<rect x="{x}" y="{326-hh}" width="{ww-3*lit}" height="{hh}" fill="{col}"/>'
-            if lit:
-                for yy in range(326-hh+12,318,16):
-                    for xx in range(x+9,x+ww-12,13):
-                        if R.random()<.3: b+=f'<rect{" class="+chr(34)+"tw"+chr(34) if R.random()<.35 else ""} style="animation-delay:-{R.random()*9:.1f}s" x="{xx}" y="{yy}" width="5" height="7" fill="{R.choice(["#D9D9E6","#D9D9E6","#9C8CFF"])}"/>'
-            x+=ww
-    b+='</g><path d="M694 26V326" stroke="#101014" stroke-width="8"/><rect x="30" y="26" width="800" height="300" fill="none" stroke="#17171C" stroke-width="8"/>'
-    b+='<ellipse class="gl" cx="360" cy="230" rx="430" ry="240" fill="url(#mg)"/><rect y="404" width="860" height="48" fill="#0C0C0F"/><path d="M0 404H860" stroke="#2C2C35" stroke-width="2"/>'
-    b+='<path d="M326 366h68l12 38h-92z" fill="#15151A"/><rect x="290" y="398" width="140" height="8" rx="4" fill="#1F1F26"/><rect x="62" y="50" width="596" height="322" rx="14" fill="#09090B" stroke="#34343F" stroke-width="3"/><rect x="74" y="62" width="572" height="298" rx="6" fill="#0D0D11"/>'
-    b+="".join(f'<circle cx="{96+i*18}" cy="82" r="5" fill="{c}"/>' for i,c in enumerate(["#3A3A46","#3A3A46","#8B6CFF"]))
-    nm=raw(BD,74,"Bengühan"); b+='<g class="nm">'+tx(BD,74,"Bengühan",96,170,"#FFFFFF")+f'</g><rect class="cu" x="{96+nm[0]+12:.0f}" y="116" width="5" height="56" fill="#8B6CFF"/>'
+    "gece masası: solda ekran, sağda ayrı duran pencere"
+    import random; R=random.Random(5); w,h=860,400; d,_=panel(w,h)
+    d+='<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#07070B"/><stop offset="1" stop-color="#20213A"/></linearGradient><clipPath id="wi"><rect x="664" y="56" width="150" height="196" rx="6"/></clipPath><radialGradient id="mg"><stop stop-color="#7F86C9" stop-opacity=".16"/><stop offset="1" stop-color="#7F86C9" stop-opacity="0"/></radialGradient>'
+    b='<rect width="860" height="400" fill="#08080A"/><ellipse class="gl" cx="325" cy="190" rx="400" ry="230" fill="url(#mg)"/>'
+    # pencere
+    b+='<g clip-path="url(#wi)"><rect x="664" y="56" width="150" height="196" fill="url(#sk)"/><path d="M778 82a21 21 0 1 0 12 34a18 18 0 0 1-12-34z" fill="#E8E8F0"/>'
+    for x,y in ((684,78),(712,96),(738,72),(696,128),(728,140),(800,148),(750,120)): b+=f'<circle class="tw" style="animation-delay:-{R.random()*9:.1f}s" cx="{x}" cy="{y}" r="1.4" fill="#fff"/>'
+    for x,ww,hh in ((660,38,62),(699,30,92),(730,42,54),(773,46,78)):
+        b+=f'<rect x="{x}" y="{252-hh}" width="{ww}" height="{hh}" fill="#0B0B11"/>'
+        for yy in range(252-hh+10,246,14):
+            for xx in range(x+7,x+ww-7,11):
+                if R.random()<.42: b+=f'<rect{" class="+chr(34)+"tw"+chr(34) if R.random()<.4 else ""} style="animation-delay:-{R.random()*9:.1f}s" x="{xx}" y="{yy}" width="4" height="6" fill="{R.choice(["#D9D9E6","#D9D9E6","#9C8CFF"])}"/>'
+    b+='</g><path d="M739 56V252" stroke="#26262E" stroke-width="4"/><rect x="664" y="56" width="150" height="196" rx="6" fill="none" stroke="#26262E" stroke-width="6"/><path d="M654 256H824" stroke="#33333E" stroke-width="7" stroke-linecap="round"/>'
+    # masa + ekran
+    b+='<rect y="356" width="860" height="44" fill="#0E0E12"/><path d="M0 356H860" stroke="#2C2C35" stroke-width="2"/><path d="M296 316h58l10 36h-78z" fill="#17171C"/><rect x="262" y="350" width="126" height="7" rx="3.5" fill="#25252D"/><rect x="40" y="40" width="570" height="280" rx="14" fill="#0D0D11" stroke="#3A3A46" stroke-width="3"/>'
+    b+="".join(f'<circle cx="{70+i*17}" cy="68" r="4.5" fill="{c}"/>' for i,c in enumerate(["#3A3A46","#3A3A46","#8B6CFF"]))
+    t="Hello, my name is Bengühan"; ww=raw(MD,33,t)[0]; assert ww<480,ww
+    b+='<g class="nm">'+tx(MD,33,t,68,126,"#FFFFFF")+f'</g><rect class="cu" x="{68+ww+8:.0f}" y="100" width="3" height="31" fill="#8B6CFF"/>'
     rows=[("studies","Computer Engineering, BAU"),("builds","mobile and web apps"),("shipped","Closetra, on the App Store"),("next","something new...")]
-    css="@keyframes nm{0%{clip-path:inset(-20% 100% -40% 0)}100%{clip-path:inset(-20% -5% -40% 0)}}.nm{animation:nm 1.3s steps(8) both}"
+    css="@keyframes nm{0%{clip-path:inset(-20% 100% -40% 0)}100%{clip-path:inset(-20% -5% -40% 0)}}.nm{animation:nm 1.6s steps(26) both}"
     for i,(k,v) in enumerate(rows):
-        y=226+i*35; b+=f'<g class="r" style="animation-delay:{1.4+i*.45:.2f}s">'+tx(MO,20,k,97,y,"#8F8F9E")+tx(MO,20,v,97+W10,y,"#E9E9F0")+"</g>"
-    b+='<path d="M738 368h38v26a10 10 0 0 1-10 10h-18a10 10 0 0 1-10-10z" fill="#26262E"/><path d="M776 376h6a8 8 0 0 1 0 18h-6" fill="none" stroke="#26262E" stroke-width="5"/><g fill="none" stroke="#E9E9F0" stroke-width="2.5" stroke-linecap="round" opacity=".45"><path class="st" d="M750 358q-6-9 0-17t0-17"/><path class="st s2" d="M764 358q-6-9 0-17t0-17"/></g>'
-    css+="@keyframes r{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.r{animation:r .4s ease-out both}@keyframes tw{0%,60%,100%{opacity:1}70%,90%{opacity:.15}}.tw{animation:tw 9s linear infinite}@keyframes gl{50%{opacity:.65}}.gl{animation:gl 6s ease-in-out infinite}@keyframes cu{0%,50%{opacity:1}51%,100%{opacity:0}}.cu{animation:cu 1.1s linear infinite}@keyframes st{0%{transform:translateY(6px);opacity:0}40%{opacity:1}100%{transform:translateY(-10px);opacity:0}}.st{animation:st 4s ease-in-out infinite}.s2{animation-delay:-2s}"
-    save("about",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',"Bengühan. "+". ".join(f"{k}: {v}" for k,v in rows))
+        y=182+i*34; b+=f'<g class="r" style="animation-delay:{1.7+i*.4:.2f}s">'+tx(MO,20,k,69,y,"#8F8F9E")+tx(MO,20,v,69+W10,y,"#E9E9F0")+"</g>"
+    b+='<path d="M716 322h34v24a10 10 0 0 1-10 10h-14a10 10 0 0 1-10-10z" fill="#33333E"/><path d="M750 329h5a7.500 7.500 0 0 1 0 15h-5" fill="none" stroke="#33333E" stroke-width="5"/><g fill="none" stroke="#E9E9F0" stroke-width="2.500" stroke-linecap="round" opacity=".45"><path class="st" d="M727 312q-5-7 0-14t0-14"/><path class="st s2" d="M740 312q-5-7 0-14t0-14"/></g>'
+    css+="@keyframes r{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.r{animation:r .4s ease-out both}@keyframes tw{0%,60%,100%{opacity:1}70%,90%{opacity:.15}}.tw{animation:tw 9s linear infinite}@keyframes gl{50%{opacity:.6}}.gl{animation:gl 6s ease-in-out infinite}@keyframes cu{0%,50%{opacity:1}51%,100%{opacity:0}}.cu{animation:cu 1.1s linear infinite}@keyframes st{0%{transform:translateY(6px);opacity:0}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}.st{animation:st 4s ease-in-out infinite}.s2{animation-delay:-2s}"
+    save("intro",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',t+". "+". ".join(f"{k}: {v}" for k,v in rows))
 
 def stats():
     "dil dağılımı (herkese açık depolar, GitHub'dan canlı okunur) + birkaç sayı"

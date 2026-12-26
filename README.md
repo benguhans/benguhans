@@ -1,4 +1,4 @@
-<img src="img/about.svg" width="100%" alt="Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: something new.">
+<img src="img/intro.svg" width="100%" alt="Hello, my name is Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: something new.">
 
 ## 🚀 Projects
 
@@ -26,6 +26,11 @@
 ## 📊 GitHub
 
 <img src="img/stats.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github.com/Benguhan/Benguhan/raw/output/snake-dark.svg">
+<img src="https://github.com/Benguhan/Benguhan/raw/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions">
+</picture>
 
 ## 📬 Connect With Me
 
