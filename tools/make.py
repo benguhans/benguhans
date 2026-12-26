@@ -4,7 +4,7 @@ import os,subprocess,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
 # (dosya adı, kat, ad, açıklama, sağdaki yazı, yayında mı)
 PROJECTS=[
- ("closetra","1","Closetra","Outfit ideas from the clothes you own","App Store",True),
+ ("closetra","1","Closetra","Outfit ideas from the clothes you own","See project",True),
  # yayına girince: "Coming soon" -> "App Store", "soon" -> True, README'de resme mağaza linki
  ("plotlist","2","Plotlist","Track movies, series, books and podcasts","Coming soon","soon"),
  ("upcoming","3","Next project","Something new is on the way","",False),

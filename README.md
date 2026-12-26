@@ -2,7 +2,7 @@
 
 ## 🚀 Projects
 
-<a href="https://apps.apple.com/app/id6850379332"><img src="img/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. On the App Store."></a>
+<a href="https://github.com/Benguhan/closetra-app"><img src="img/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. See the project."></a>
 
 <img src="img/plotlist.svg" width="100%" alt="2. Plotlist: track movies, series, books and podcasts. Coming soon.">
 
