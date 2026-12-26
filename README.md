@@ -1,12 +1,10 @@
-<img src="img/hello.svg" width="100%" alt="Hello, my name is Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: Plotlist, coming soon.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/intro-dark.svg"><img src="img/intro-light.svg" width="100%" alt="Hello, my name is Bengühan. Computer Engineering student at BAU. I build mobile and web apps. Closetra is out, Plotlist is next."></picture>
 
-## 🚀 Projects
+### Projects
 
-<a href="https://github.com/Benguhan/closetra-app"><img src="img/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. See the project."></a>
-
-<a href="https://github.com/Benguhan/plotlist-app"><img src="img/plotlist.svg" width="100%" alt="2. Plotlist: track movies, series, books and podcasts. Coming soon."></a>
-
-<img src="img/upcoming.svg" width="100%" alt="3. Next project: something new is on the way.">
+<a href="https://github.com/Benguhan/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-dark.svg"><img src="img/closetra-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
+<a href="https://github.com/Benguhan/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-dark.svg"><img src="img/plotlist-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. Coming soon."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-dark.svg"><img src="img/upcoming-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
 
 <details>
 <summary>Older projects</summary>
