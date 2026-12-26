@@ -1,10 +1,12 @@
-<img src="img/intro.svg" width="100%" alt="Hello, my name is Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: something new.">
+<img src="img/hello.svg" width="100%" alt="Hello, my name is Bengühan. Studies Computer Engineering at BAU. Builds mobile and web apps. Shipped Closetra on the App Store. Next: Plotlist, coming soon.">
 
 ## 🚀 Projects
 
 <a href="https://apps.apple.com/app/id6850379332"><img src="img/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. On the App Store."></a>
 
-<img src="img/next.svg" width="100%" alt="2. Next project: something new is on the way.">
+<img src="img/plotlist.svg" width="100%" alt="2. Plotlist: track movies, series, books and podcasts. Coming soon.">
+
+<img src="img/upcoming.svg" width="100%" alt="3. Next project: something new is on the way.">
 
 <details>
 <summary>Older projects</summary>

@@ -5,7 +5,9 @@ HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
 # (dosya adı, kat, ad, açıklama, sağdaki yazı, yayında mı)
 PROJECTS=[
  ("closetra","1","Closetra","Outfit ideas from the clothes you own","App Store",True),
- ("next","2","Next project","Something new is on the way","Soon",False),
+ # yayına girince: "Coming soon" -> "App Store", "soon" -> True, README'de resme mağaza linki
+ ("plotlist","2","Plotlist","Track movies, series, books and podcasts","Coming soon","soon"),
+ ("upcoming","3","Next project","Something new is on the way","",False),
 ]
 
 if not os.path.exists(HERE+"/glyph"): subprocess.run(["swiftc","-O",HERE+"/glyph.swift","-o",HERE+"/glyph"],check=True)
@@ -36,8 +38,8 @@ def project(i,p):
     b+=f'<path d="M112 0V{h}" stroke="#000" stroke-opacity=".6" stroke-width="3"/><path d="M114.5 0V{h}" stroke="#FFFFFF" stroke-opacity=".14"/>'
     b+=digit(fl,44,42,1,RED,"" if live else "dim")+tx(BD,38,t,144,62,CREAM if live else MUTE)+tx(RG,23,ds,145,99,MUTE if live else "#7E7E8C")
     rw=raw(MD,23,rt)[0]
-    if live: b+=tx(MD,23,rt,776,75,EMB,1)+f'<g class="go"><path d="M792 76l14-14M795 62h11v11" fill="none" stroke="{EMB}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>'
-    else: b+=tx(MD,23,rt,808,75,"#7E7E8C",1)
+    if live is True: b+=tx(MD,23,rt,776,75,EMB,1)+f'<g class="go"><path d="M792 76l14-14M795 62h11v11" fill="none" stroke="{EMB}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>'
+    else: b+=tx(MD,23,rt,808,75,"#C4C4D0" if live else "#7E7E8C",1)
     css="@keyframes s{to{transform:translateX(1460px)}}.s{animation:s 9s linear infinite}@keyframes go{0%,70%,100%{transform:none}85%{transform:translate(4px,-4px)}}.go{animation:go 4s ease-in-out infinite}@keyframes dim{0%,100%{opacity:.25}50%{opacity:.75}}.dim{opacity:.5;animation:dim 4s ease-in-out infinite}"
     save(k,w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',f"{t}: {ds}. {rt}")
 
@@ -68,13 +70,13 @@ def about():
     b+="".join(f'<circle cx="{70+i*17}" cy="68" r="4.5" fill="{c}"/>' for i,c in enumerate(["#3A3A46","#3A3A46","#8B6CFF"]))
     t="Hello, my name is Bengühan"; ww=raw(MD,33,t)[0]; assert ww<480,ww
     b+='<g class="nm">'+tx(MD,33,t,68,126,"#FFFFFF")+f'</g><rect class="cu" x="{68+ww+8:.0f}" y="100" width="3" height="31" fill="#8B6CFF"/>'
-    rows=[("studies","Computer Engineering, BAU"),("builds","mobile and web apps"),("shipped","Closetra, on the App Store"),("next","something new...")]
+    rows=[("studies","Computer Engineering, BAU"),("builds","mobile and web apps"),("shipped","Closetra, on the App Store"),("next","Plotlist, coming soon")]
     css="@keyframes nm{0%{clip-path:inset(-20% 100% -40% 0)}100%{clip-path:inset(-20% -5% -40% 0)}}.nm{animation:nm 1.6s steps(26) both}"
     for i,(k,v) in enumerate(rows):
         y=182+i*34; b+=f'<g class="r" style="animation-delay:{1.7+i*.4:.2f}s">'+tx(MO,20,k,69,y,"#8F8F9E")+tx(MO,20,v,69+W10,y,"#E9E9F0")+"</g>"
     b+='<path d="M716 322h34v24a10 10 0 0 1-10 10h-14a10 10 0 0 1-10-10z" fill="#33333E"/><path d="M750 329h5a7.500 7.500 0 0 1 0 15h-5" fill="none" stroke="#33333E" stroke-width="5"/><g fill="none" stroke="#E9E9F0" stroke-width="2.500" stroke-linecap="round" opacity=".45"><path class="st" d="M727 312q-5-7 0-14t0-14"/><path class="st s2" d="M740 312q-5-7 0-14t0-14"/></g>'
     css+="@keyframes r{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.r{animation:r .4s ease-out both}@keyframes tw{0%,60%,100%{opacity:1}70%,90%{opacity:.15}}.tw{animation:tw 9s linear infinite}@keyframes gl{50%{opacity:.6}}.gl{animation:gl 6s ease-in-out infinite}@keyframes cu{0%,50%{opacity:1}51%,100%{opacity:0}}.cu{animation:cu 1.1s linear infinite}@keyframes st{0%{transform:translateY(6px);opacity:0}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}.st{animation:st 4s ease-in-out infinite}.s2{animation-delay:-2s}"
-    save("intro",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',t+". "+". ".join(f"{k}: {v}" for k,v in rows))
+    save("hello",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',t+". "+". ".join(f"{k}: {v}" for k,v in rows))
 
 def stats():
     "dil dağılımı (herkese açık depolar, GitHub'dan canlı okunur) + birkaç sayı"
