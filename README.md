@@ -4,7 +4,7 @@
 
 <a href="https://github.com/Benguhan/closetra-app"><img src="img/closetra.svg" width="100%" alt="1. Closetra: outfit ideas from the clothes you own. See the project."></a>
 
-<img src="img/plotlist.svg" width="100%" alt="2. Plotlist: track movies, series, books and podcasts. Coming soon.">
+<a href="https://github.com/Benguhan/plotlist-app"><img src="img/plotlist.svg" width="100%" alt="2. Plotlist: track movies, series, books and podcasts. Coming soon."></a>
 
 <img src="img/upcoming.svg" width="100%" alt="3. Next project: something new is on the way.">
 
