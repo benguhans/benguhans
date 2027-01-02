@@ -7,11 +7,20 @@
 <a href="https://github.com/benguhans/son-masa-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/sonmasa-4-dark.svg"><img src="img/sonmasa-4-light.svg" width="100%" alt="Son Masa: an okey game with a mystery to solve. Coming soon."></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-4-dark.svg"><img src="img/upcoming-4-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
 
-<details>
+<details open>
 <summary>Older projects</summary>
 <br>
 
-[Angular-Kanban](https://github.com/benguhans/Angular-Kanban) · [KidZone](https://github.com/benguhans/KidZone) · [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [Pokédex](https://benguhans.github.io/Pokedex/) · [NGXS-EX](https://github.com/benguhans/NGXS-EX) · [Be My Valentine](https://benguhans.github.io/beMyValentine/)
+<p align="center">
+<a href="https://benguhans.github.io/Angular-Kanban/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-kanban-4-dark.svg"><img src="img/old-kanban-4-light.svg" width="32%" alt="Kanban"></picture></a>
+<a href="https://benguhans.github.io/Pokedex/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-pokedex-4-dark.svg"><img src="img/old-pokedex-4-light.svg" width="32%" alt="Pokédex"></picture></a>
+<a href="https://benguhans.github.io/beMyValentine/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-valentine-4-dark.svg"><img src="img/old-valentine-4-light.svg" width="32%" alt="Be My Valentine"></picture></a>
+<a href="https://benguhans.github.io/NumberGuessingGame/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-guess-4-dark.svg"><img src="img/old-guess-4-light.svg" width="32%" alt="Guess the Number"></picture></a>
+<a href="https://benguhans.github.io/DiceRoller/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-dice-4-dark.svg"><img src="img/old-dice-4-light.svg" width="32%" alt="Dice Roller"></picture></a>
+<a href="https://github.com/benguhans/KidZone"><picture><source media="(prefers-color-scheme: dark)" srcset="img/old-kidzone-4-dark.svg"><img src="img/old-kidzone-4-light.svg" width="32%" alt="KidZone"></picture></a>
+</p>
+
+Also: [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [NGXS-EX](https://github.com/benguhans/NGXS-EX)
 
 </details>
 

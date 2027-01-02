@@ -1,4 +1,4 @@
-"""Üst kısmı ve proje listesini çizer (koyu + açık):  python3 tools/top.py   (Mac gerekir)
+"""Üst kısmı, proje listesini ve eski projelerin küçük kartlarını çizer (koyu + açık):  python3 tools/top.py   (Mac gerekir)
 Yeni proje: simgesini tools/icons/<ad>.jpg olarak koy, PROJECTS'e bir satır ekle, README.md'deki bir proje bloğunu çoğalt."""
 import os,subprocess,functools,base64,random
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
@@ -9,6 +9,15 @@ PROJECTS=[
  ("plotlist","Plotlist","Track movies, series, books and podcasts","On the App Store",True),
  ("sonmasa","Son Masa","An okey game with a mystery to solve","Coming soon",True),
  ("upcoming","Next project","Something new is on the way","",False),
+]
+# eski projeler: ekran görüntüsü tools/shots/<ad>.jpg (660x440), simge 32x32 çizim
+OLD=[
+ ("kanban","Kanban",'<rect width="32" height="32" rx="8" fill="#1B2130"/><rect x="5" y="6" width="6" height="20" rx="2" fill="#FF6B6B"/><rect x="13" y="6" width="6" height="13" rx="2" fill="#FFC857"/><rect x="21" y="6" width="6" height="8" rx="2" fill="#51CF8A"/>'),
+ ("pokedex","Pokédex",'<rect width="32" height="32" rx="8" fill="#D5303E"/><circle cx="16" cy="16" r="8.5" fill="#56B9EE" stroke="#FFF" stroke-width="3"/>'),
+ ("valentine","Be My Valentine",'<rect width="32" height="32" rx="8" fill="#FFD3DA"/><path transform="translate(5.5 6) scale(.66)" d="M16 28C6 20 2 15 2 9.5A7 7 0 0 1 16 7a7 7 0 0 1 14 2.5C30 15 26 20 16 28z" fill="#F4728C" stroke="#3B1D18" stroke-width="3"/>'),
+ ("guess","Guess the Number",'<rect width="32" height="32" rx="8" fill="#FFC533"/><path d="M11 12.5a5 5 0 1 1 7.5 4.3q-2.5 1.4-2.5 3.7" fill="none" stroke="#241A3D" stroke-width="3.5" stroke-linecap="round"/><circle cx="16" cy="25.5" r="2.2" fill="#241A3D"/>'),
+ ("dice","Dice Roller",'<rect width="32" height="32" rx="8" fill="#14523F"/><rect x="6" y="6" width="20" height="20" rx="5" fill="#FBF3E2"/><g fill="#C8342F"><circle cx="11.5" cy="11.5" r="2"/><circle cx="16" cy="16" r="2"/><circle cx="20.5" cy="20.5" r="2"/></g>'),
+ ("kidzone","KidZone",'<rect width="32" height="32" rx="8" fill="#6200EE"/><path d="M12 8v16M21 8l-9 9M15 14.5L21.5 24" fill="none" stroke="#FFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'),
 ]
 THEMES={"dark":dict(ink="#F0F0F5",sub="#9A9AA6",dim="#6E6E7A",line="#4A4A57",acc="#9B86FF"),
         "light":dict(ink="#1B1B22",sub="#5E5E6A",dim="#7C7C88",line="#CDCDD6",acc="#6D4DF2")}
@@ -48,13 +57,21 @@ def intro(th,c):
 def project(th,c,i,p):
     k,t,ds,rt,link=p; w,h=860,92; b=f'<path d="M84 .75H860" stroke="{c["line"]}" stroke-opacity=".6"/>' if i else ""
     f=f"{HERE}/icons/{k}.jpg"
-    if os.path.exists(f): b+=f'<clipPath id="i"><rect x="4" y="20" width="52" height="52" rx="12"/></clipPath><image clip-path="url(#i)" x="4" y="20" width="52" height="52" href="data:image/jpeg;base64,{base64.b64encode(open(f,"rb").read()).decode()}"/><rect x="4.5" y="20.5" width="51" height="51" rx="11.500" fill="none" stroke="{c["line"]}" stroke-opacity=".7"/>'
-    else: b+=f'<rect x="4.75" y="20.75" width="50.500" height="50.500" rx="11.500" fill="none" stroke="{c["line"]}" stroke-width="1.5" stroke-dasharray="4 5"/><path class="p" d="M30 39v14M23 46h14" stroke="{c["dim"]}" stroke-width="1.5" stroke-linecap="round"/>'
+    if os.path.exists(f): b+=f'<clipPath id="i"><rect x="4" y="20" width="52" height="52" rx="12"/></clipPath><image clip-path="url(#i)" x="4" y="20" width="52" height="52" href="data:image/jpeg;base64,{base64.b64encode(open(f,"rb").read()).decode()}"/><rect x="4.5" y="20.5" width="51" height="51" rx="11.5" fill="none" stroke="{c["line"]}" stroke-opacity=".7"/>'
+    else: b+=f'<rect x="4.75" y="20.75" width="50.5" height="50.5" rx="11.5" fill="none" stroke="{c["line"]}" stroke-width="1.5" stroke-dasharray="4 5"/><path class="p" d="M30 39v14M23 46h14" stroke="{c["dim"]}" stroke-width="1.5" stroke-linecap="round"/>'
     b+=tx(MD,25,t,84,42,c["ink"] if link else c["dim"])+tx(RG,19,ds,84,70,c["sub"] if link else c["dim"])
     if rt: b+=tx(RG,19,rt,824 if link else 856,52,c["sub"],1)
     if link: b+=f'<path class="go" d="M838 46h16M848 40l6 6-6 6" fill="none" stroke="{c["acc"]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
     save(k,th,w,h,"@keyframes go{0%,70%,100%{transform:none}85%{transform:translateX(4px)}}.go{animation:go 4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}.p{animation:p 4s ease-in-out infinite}",b,f"{t}: {ds}. {rt}".strip())
 
+def old(th,c,p):
+    k,t,ic=p; w,h=420,340
+    b=f'<clipPath id="s"><rect x="2" y="2" width="416" height="277" rx="16"/></clipPath><image clip-path="url(#s)" x="2" y="2" width="416" height="277.3" href="data:image/jpeg;base64,{base64.b64encode(open(f"{HERE}/shots/{k}.jpg","rb").read()).decode()}"/><rect x="2" y="2" width="416" height="277" rx="16" fill="none" stroke="{c["line"]}" stroke-width="1.5"/>'
+    b+=f'<g transform="translate(4 294)">{ic}</g>'+tx(MD,25,t,48,319,c["ink"])
+    b+=f'<path d="M392 310h18M404 304l6 6-6 6" fill="none" stroke="{c["acc"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+    save("old-"+k,th,w,h,"",b,t)
+
 for th,c in THEMES.items():
     intro(th,c)
     for i,p in enumerate(PROJECTS): project(th,c,i,p)
+    for p in OLD: old(th,c,p)
