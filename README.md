@@ -35,7 +35,7 @@ Also: [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [NGXS-EX](htt
 
 ## 📊 GitHub
 
-<img src="img/stats-3.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
+<img src="img/stats-4.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/benguhans/benguhans/raw/output/snake-dark.svg">
