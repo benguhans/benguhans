@@ -11,7 +11,7 @@
 <summary>Older projects</summary>
 <br>
 
-[Angular-Kanban](https://github.com/benguhans/Angular-Kanban) · [KidZone](https://github.com/benguhans/KidZone) · [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [Pokedex](https://github.com/benguhans/Pokedex) · [NGXS-EX](https://github.com/benguhans/NGXS-EX) · [Be My Valentine](https://benguhans.github.io/beMyValentine/)
+[Angular-Kanban](https://github.com/benguhans/Angular-Kanban) · [KidZone](https://github.com/benguhans/KidZone) · [Netflix](https://github.com/benguhans/Netflix/tree/dev2) · [Pokédex](https://benguhans.github.io/Pokedex/) · [NGXS-EX](https://github.com/benguhans/NGXS-EX) · [Be My Valentine](https://benguhans.github.io/beMyValentine/)
 
 </details>
 
