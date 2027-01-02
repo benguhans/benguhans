@@ -46,4 +46,4 @@ def stats():
 
 stats()
 badge("linkedin","LinkedIn","#2A2A34"); badge("appstore","App Store","#17171C")
-for n,t in (("reactnative","React Native"),("expo","Expo")): badge(n,t,"#17171C" if n=="expo" else "#2A2A34")
+for n,t in (("reactnative","React Native"),("expo","Expo"),("capacitor","Capacitor"),("onnx","ONNX Runtime")): badge(n,t,"#17171C" if n in ("expo","onnx") else "#2A2A34")
