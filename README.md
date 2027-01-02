@@ -18,7 +18,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,angular,swift,java,cpp,unity,threejs,androidstudio,bootstrap,workers,supabase,postgres,sqlite,firebase,git,github&theme=dark&perline=7" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind, Angular, Swift, Java, C++, Unity, Three.js, Android Studio, Bootstrap, Cloudflare Workers, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub">
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,angular,swift,java,py,cpp,unity,threejs,androidstudio,bootstrap,workers,supabase,postgres,sqlite,firebase,git,github&theme=dark&perline=11" width="100%" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind, Angular, Swift, Java, Python, C++, Unity, Three.js, Android Studio, Bootstrap, Cloudflare Workers, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub">
 </p>
 <p align="center">
 <img src="img/reactnative.svg" height="28" alt="React Native"> <img src="img/expo.svg" height="28" alt="Expo"> <img src="img/capacitor.svg" height="28" alt="Capacitor"> <img src="img/onnx.svg" height="28" alt="ONNX Runtime">
