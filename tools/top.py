@@ -2,11 +2,12 @@
 Yeni proje: simgesini tools/icons/<ad>.jpg olarak koy, PROJECTS'e bir satır ekle, README.md'deki bir proje bloğunu çoğalt."""
 import os,subprocess,functools,base64,random
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
-VER="-2"  # çizim değişince artır, README.md'de de değiştir: GitHub eski resmi önbellekte tutuyor
+VER="-3"  # çizim değişince artır, README.md'de de değiştir: GitHub eski resmi önbellekte tutuyor
 # (dosya adı, ad, açıklama, sağdaki yazı, tıklanır mı)
 PROJECTS=[
  ("closetra","Closetra","Outfit ideas from the clothes you own","On the App Store",True),
  ("plotlist","Plotlist","Track movies, series, books and podcasts","On the App Store",True),
+ ("sonmasa","Son Masa","An okey game with a mystery to solve","Coming soon",True),
  ("upcoming","Next project","Something new is on the way","",False),
 ]
 THEMES={"dark":dict(ink="#F0F0F5",sub="#9A9AA6",dim="#6E6E7A",line="#4A4A57",acc="#9B86FF"),

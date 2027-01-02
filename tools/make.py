@@ -42,7 +42,7 @@ def stats():
         b+=tx(MD,19,n,36,y+17,CREAM)+f'<rect class="b" style="animation-delay:{i*.1:.1f}s" x="182" y="{y+3}" width="{bw:.0f}" height="16" rx="4" fill="#C4C4D0"/>'+tx(MD,18,f"{100*v/tot:.0f}%",182+bw+12,y+17,MUTE)
     for i,(n,t) in enumerate([("2","apps on the App Store"),(str(u["repositories"]["totalCount"]),"public repositories"),(u["createdAt"][:4],"joined GitHub")]):
         b+=tx(BD,36,n,596,62+i*76,CREAM)+tx(RG,18,t,597,86+i*76,MUTE)
-    save("stats-2",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',"Languages in public repositories: "+", ".join(f"{n} {100*v/tot:.0f}%" for n,v in top))
+    save("stats-3",w,h,css,f'<defs>{d}</defs><g clip-path="url(#c)">{b}</g>{frame(w,h)}',"Languages in public repositories: "+", ".join(f"{n} {100*v/tot:.0f}%" for n,v in top))
 
 stats()
 badge("linkedin","LinkedIn","#2A2A34"); badge("appstore","App Store","#17171C")
