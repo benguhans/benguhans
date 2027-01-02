@@ -1,10 +1,10 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/intro-dark.svg"><img src="img/intro-light.svg" width="100%" alt="Hello, my name is Bengühan. Computer Engineering student at BAU. I build mobile and web apps. Closetra is out, Plotlist is next."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/intro-2-dark.svg"><img src="img/intro-2-light.svg" width="100%" alt="Hello, my name is Bengühan. Computer Engineering student at BAU. I build mobile and web apps. Closetra and Plotlist are on the App Store."></picture>
 
 ### Projects
 
-<a href="https://github.com/benguhans/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-dark.svg"><img src="img/closetra-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
-<a href="https://github.com/benguhans/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-dark.svg"><img src="img/plotlist-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. Coming soon."></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-dark.svg"><img src="img/upcoming-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
+<a href="https://github.com/benguhans/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-2-dark.svg"><img src="img/closetra-2-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
+<a href="https://github.com/benguhans/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-2-dark.svg"><img src="img/plotlist-2-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. On the App Store."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-2-dark.svg"><img src="img/upcoming-2-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
 
 <details>
 <summary>Older projects</summary>
@@ -25,7 +25,7 @@
 
 ## 📊 GitHub
 
-<img src="img/stats.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
+<img src="img/stats-2.svg" width="100%" alt="Languages in my public repositories, and a few numbers">
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github.com/benguhans/benguhans/raw/output/snake-dark.svg">
@@ -36,5 +36,5 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/benguhansahin/"><img src="img/linkedin.svg" height="32" alt="LinkedIn"></a>
-<a href="https://apps.apple.com/app/id6850379332"><img src="img/appstore.svg" height="32" alt="App Store"></a>
+<a href="https://apps.apple.com/developer/id6850379336"><img src="img/appstore.svg" height="32" alt="App Store"></a>
 </p>
