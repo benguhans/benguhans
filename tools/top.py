@@ -2,7 +2,7 @@
 Yeni proje: simgesini tools/icons/<ad>.jpg olarak koy, PROJECTS'e bir satır ekle, README.md'deki bir proje bloğunu çoğalt."""
 import os,subprocess,functools,base64,random
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+"/../img"
-VER="-3"  # çizim değişince artır, README.md'de de değiştir: GitHub eski resmi önbellekte tutuyor
+VER="-4"  # çizim değişince artır, README.md'de de değiştir: GitHub eski resmi önbellekte tutuyor
 # (dosya adı, ad, açıklama, sağdaki yazı, tıklanır mı)
 PROJECTS=[
  ("closetra","Closetra","Outfit ideas from the clothes you own","On the App Store",True),
@@ -21,6 +21,7 @@ def raw(f,s,t):
 def tx(f,s,t,x,y,fill,anchor=0):
     w,d=raw(f,s,t); return f'<path transform="translate({x-w*anchor:.1f} {y})" d="{d}" fill="{fill}"/>'
 def save(n,th,w,h,css,b,label):
+    label=label.replace("&","&amp;")
     open(f"{OUT}/{n}{VER}-{th}.svg","w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}"><title>{label}</title><style>{css}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>{b}</svg>')
 
 def intro(th,c):
@@ -39,7 +40,7 @@ def intro(th,c):
         b+=f'<rect class="tw" style="animation-delay:-{R.random()*7:.1f}s" x="{x-1.5}" y="{y-2.5}" width="3" height="5" rx=".8" fill="{c["acc"] if R.random()<.35 else c["sub"]}"/>'
     t="Hello, my name is Bengühan"; ww=raw(RG,30,t)[0]; assert ww<430,ww
     b+='<g class="nm">'+tx(RG,30,t,78,80,c["ink"])+f'</g><rect class="cu" x="{78+ww+8:.0f}" y="57" width="1.5" height="28" fill="{c["acc"]}"/>'
-    rows=["Computer Engineering student at BAU","I build mobile and web apps","Closetra and Plotlist are on the App Store"]
+    rows=["Customer & AI Support Consultant", "Before that: game and frontend development", "After hours, I build my own apps"]
     for i,v in enumerate(rows): b+=f'<g class="r" style="animation-delay:{1.5+i*.25:.2f}s">'+tx(RG,19,v,79,120+i*31,c["sub"])+"</g>"
     css="@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.d{stroke-dasharray:1;animation:d 1.8s ease-in-out both}@keyframes nm{from{clip-path:inset(-20% 100% -40% 0)}to{clip-path:inset(-20% -5% -40% 0)}}.nm{animation:nm 1.4s steps(26) both}@keyframes r{from{opacity:0}to{opacity:1}}.r{animation:r .7s ease-out both}@keyframes tw{0%,60%,100%{opacity:.9}75%{opacity:.2}}.tw{animation:tw 7s ease-in-out infinite}@keyframes cu{0%,50%{opacity:1}51%,100%{opacity:0}}.cu{animation:cu 1.2s linear infinite}@keyframes st{0%{transform:translateY(5px);opacity:0}40%{opacity:1}100%{transform:translateY(-7px);opacity:0}}.st{animation:st 4.5s ease-in-out infinite}.s2{animation-delay:-2.2s}"
     save("intro",th,w,h,css,d+b,t+". "+". ".join(rows))

@@ -1,11 +1,11 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/intro-3-dark.svg"><img src="img/intro-3-light.svg" width="100%" alt="Hello, my name is Bengühan. Computer Engineering student at BAU. I build mobile and web apps. Closetra and Plotlist are on the App Store."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/intro-4-dark.svg"><img src="img/intro-4-light.svg" width="100%" alt="Hello, my name is Bengühan. Customer &amp; AI Support Consultant. Before that: game and frontend development. After hours, I build my own apps."></picture>
 
 ### Projects
 
-<a href="https://github.com/benguhans/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-3-dark.svg"><img src="img/closetra-3-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
-<a href="https://github.com/benguhans/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-3-dark.svg"><img src="img/plotlist-3-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. On the App Store."></picture></a>
-<a href="https://github.com/benguhans/son-masa-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/sonmasa-3-dark.svg"><img src="img/sonmasa-3-light.svg" width="100%" alt="Son Masa: an okey game with a mystery to solve. Coming soon."></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-3-dark.svg"><img src="img/upcoming-3-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
+<a href="https://github.com/benguhans/closetra-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/closetra-4-dark.svg"><img src="img/closetra-4-light.svg" width="100%" alt="Closetra: outfit ideas from the clothes you own. On the App Store."></picture></a>
+<a href="https://github.com/benguhans/plotlist-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/plotlist-4-dark.svg"><img src="img/plotlist-4-light.svg" width="100%" alt="Plotlist: track movies, series, books and podcasts. On the App Store."></picture></a>
+<a href="https://github.com/benguhans/son-masa-app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/sonmasa-4-dark.svg"><img src="img/sonmasa-4-light.svg" width="100%" alt="Son Masa: an okey game with a mystery to solve. Coming soon."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/upcoming-4-dark.svg"><img src="img/upcoming-4-light.svg" width="100%" alt="Next project: something new is on the way."></picture>
 
 <details>
 <summary>Older projects</summary>
